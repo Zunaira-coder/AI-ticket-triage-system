@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Support Ticket Triage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>🤖 AI Ticket Triage System</h1>
+<p>Paste customer feedback, get urgency, sentiment & AI reply instantly</p>
+</header>
+
+<main>
+<div class="left">
+<label>Paste Support Ticket / Email:</label>
+<textarea id="ticketInput" placeholder="Example: My payment failed twice, I am very angry. Please fix urgently..."></textarea>
+<button onclick="analyzeTicket()">Analyze Ticket ✨</button>
+<button class="secondary" onclick="loadExample()">Load Example</button>
+</div>
+
+<div class="right" id="resultBox">
+<h2>Result will appear here</h2>
+<p class="muted">Paste a ticket and click Analyze</p>
+<div id="badges"></div>
+<div id="replyBox"></div>
+<button id="copyBtn" style="display:none" onclick="copyReply()">Copy Reply</button>
+</div>
+</main>
+<footer>Made by Zunaira-coder | HTML • CSS • JavaScript</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
